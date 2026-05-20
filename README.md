@@ -5,6 +5,7 @@ A complete frontend-focused electronics e-commerce platform built to demonstrate
 ## Features
 
 ### Customer Website
+
 - Premium homepage
 - Hero banner
 - Popular categories
@@ -18,6 +19,7 @@ A complete frontend-focused electronics e-commerce platform built to demonstrate
 - Footer
 
 ### Shop and Product Experience
+
 - Product listing page
 - Search
 - Category filter
@@ -43,6 +45,7 @@ A complete frontend-focused electronics e-commerce platform built to demonstrate
 - Related products
 
 ### Cart and Checkout
+
 - Cart page
 - Quantity update
 - Remove item
@@ -56,6 +59,7 @@ A complete frontend-focused electronics e-commerce platform built to demonstrate
 - Review order
 
 ### Customer Dashboard
+
 - Profile
 - My orders
 - Order status timeline
@@ -64,6 +68,7 @@ A complete frontend-focused electronics e-commerce platform built to demonstrate
 - Password change
 
 ### Admin Dashboard
+
 - Dashboard overview
 - Revenue chart
 - Best-selling products
@@ -80,6 +85,7 @@ A complete frontend-focused electronics e-commerce platform built to demonstrate
 - Settings
 
 ### Frontend Skills Demonstrated
+
 - React + TypeScript
 - React Router
 - Tailwind CSS
@@ -137,3 +143,41 @@ npm run build
 ## Notes
 
 This is a frontend portfolio project using mock data and LocalStorage. It is designed to demonstrate frontend architecture, UI/UX, state management, routing, filtering, responsive design, dashboard UI, charts, and e-commerce flows.
+
+## 📸 Screenshots
+
+### Homepage
+
+![Homepage](./screenshots/homepage.png)
+
+### Shop Page
+
+![Shop Page](./screenshots/shop.png)
+
+### Product Details
+
+![Product Details](./screenshots/product-details.png)
+
+### Cart
+
+![Cart](./screenshots/cart.png)
+
+### Checkout
+
+![Checkout](./screenshots/checkout.png)
+
+### Customer Dashboard
+
+![Customer Dashboard](./screenshots/customer-dashboard.png)
+
+### Admin Dashboard
+
+![Admin Dashboard](./screenshots/admin-dashboard.png)
+
+### Mobile View
+
+![Mobile View](./screenshots/mobile-view.png)
+
+### Tab View
+
+![Mobile View](./screenshots/tab-view.png)
