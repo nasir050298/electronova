@@ -1,0 +1,2 @@
+export function ProductSkeleton(){return <div className="card p-4"><div className="skeleton aspect-square"/><div className="mt-4 h-5 w-2/3 skeleton"/><div className="mt-3 h-4 w-full skeleton"/><div className="mt-3 h-10 w-full skeleton"/></div>}
+export function TableSkeleton(){return <div className="card p-4 space-y-3">{Array.from({length:5}).map((_,i)=><div key={i} className="h-12 skeleton" />)}</div>}

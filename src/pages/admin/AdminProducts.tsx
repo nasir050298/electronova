@@ -1,0 +1,4 @@
+import DataTable from '../../components/dashboard/DataTable';
+import { products } from '../../data/products';
+import { money } from '../../utils/money';
+export default function AdminProducts(){return <div className="space-y-5"><div className="flex justify-between"><div><h2 className="text-2xl font-black">Product Management</h2><p className="text-slate-500">CRUD UI with flexible specifications, active/featured toggles and image fields.</p></div><button className="btn-primary">Add Product</button></div><DataTable columns={['Image','Name','Category','Brand','Price','Stock','Status']} rows={products.map(p=>[<img src={p.images[0]} className="h-12 w-12 rounded-xl object-cover"/>,p.name,p.category,p.brand,money(p.discountPrice||p.price),p.stock,<span className="badge bg-emerald-500/10 text-emerald-600">Active</span>])}/></div>}

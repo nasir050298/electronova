@@ -1,0 +1,2 @@
+import { Star } from 'lucide-react';
+export default function Stars({ rating }: { rating: number }) { return <div className="flex items-center gap-0.5">{[1,2,3,4,5].map(i => <Star key={i} className={`h-4 w-4 ${i <= Math.round(rating) ? 'fill-amber-400 text-amber-400' : 'text-slate-300 dark:text-slate-700'}`} />)}<span className="ml-1 text-sm text-slate-500 dark:text-slate-400">{rating.toFixed(1)}</span></div>; }

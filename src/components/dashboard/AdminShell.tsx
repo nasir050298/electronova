@@ -1,0 +1,6 @@
+import { NavLink, Outlet } from 'react-router-dom';
+import { BarChart3, Boxes, Gift, Image, LayoutDashboard, Package, Settings, ShoppingBag, Star, Tags, Users } from 'lucide-react';
+const links = [
+  ['Overview','/admin',LayoutDashboard], ['Products','/admin/products',Package], ['Categories','/admin/categories',Boxes], ['Brands','/admin/brands',Tags], ['Orders','/admin/orders',ShoppingBag], ['Customers','/admin/customers',Users], ['Coupons','/admin/coupons',Gift], ['Banners','/admin/banners',Image], ['Reviews','/admin/reviews',Star], ['Settings','/admin/settings',Settings], ['Reports','/admin/reports',BarChart3]
+] as const;
+export default function AdminShell(){return <section className="container-x py-8"><div className="mb-6"><h1 className="text-3xl font-black">Admin Dashboard</h1><p className="text-slate-500">Professional admin UI for product, order, customer and analytics management.</p></div><div className="grid gap-6 lg:grid-cols-[260px_1fr]"><aside className="card h-fit p-3"><nav className="space-y-1">{links.map(([label,to,Icon])=><NavLink key={to} end={to==='/admin'} to={to} className={({isActive})=>`flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-semibold ${isActive?'bg-brand-500 text-white':'hover:bg-slate-100 dark:hover:bg-slate-800'}`}><Icon className="h-4 w-4"/>{label}</NavLink>)}</nav></aside><div><Outlet/></div></div></section>}

@@ -1,0 +1,1 @@
+export default function PasswordPage(){return <div className="card p-6"><h2 className="text-2xl font-black">Change Password</h2><div className="mt-6 grid gap-4 max-w-md"><input className="input" type="password" placeholder="Current password"/><input className="input" type="password" placeholder="New password"/><button className="btn-primary">Update Password</button></div></div>}

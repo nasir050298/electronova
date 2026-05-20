@@ -1,0 +1,1 @@
+export default function AddressesPage(){return <div className="card p-6"><h2 className="text-2xl font-black">Saved Addresses</h2><div className="mt-6 rounded-2xl border border-slate-200 p-5 dark:border-slate-800"><p className="font-black">Home</p><p className="text-slate-500">House 12, Road 4, Dhanmondi, Dhaka</p></div></div>}
